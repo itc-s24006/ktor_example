@@ -15,4 +15,5 @@ fun Application.module() {
 
     configureRouting()
     configureContentNegotiation() //JSONライブラリの組み込みができる
+    configureDatabase() //データベースの設定を行う
 }

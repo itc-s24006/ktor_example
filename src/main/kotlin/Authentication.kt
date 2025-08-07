@@ -18,6 +18,7 @@ fun Application.configureAuthentication() {
             passwordParamName = "pass" //ログインフォームのパスワードのパラメータ名を設定
 
             //認証の検証ロジック
+            //validateブロック内に書いた処理：フォームから送られてきたデータを認証する
             validate { credentials ->
                 if (credentials.name == "user@example.com"
                     && credentials.password == "user@pass"
